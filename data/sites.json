@@ -1,6 +1,6 @@
 {
  "code": "eesterlein",
- "collected_at": "2026-11-30T19:26:59Z",
+ "collected_at": "2026-12-02T02:54:47Z",
  "pages": {
   "/": {
    "daily": {
@@ -517,22 +517,26 @@
  "snapshot": {
   "browsers": [
    {
-    "count": 40,
+    "count": 43,
     "name": "Chrome"
    },
    {
-    "count": 5,
+    "count": 14,
     "name": "Safari"
    },
    {
-    "count": 3,
+    "count": 4,
     "name": "Firefox"
    }
   ],
   "countries": [
    {
-    "count": 35,
+    "count": 39,
     "name": "United States"
+   },
+   {
+    "count": 7,
+    "name": "United Kingdom"
    },
    {
     "count": 4,
@@ -552,13 +556,21 @@
    },
    {
     "count": 1,
+    "name": "Australia"
+   },
+   {
+    "count": 1,
+    "name": "Kuwait"
+   },
+   {
+    "count": 1,
     "name": "Sweden"
    }
   ],
-  "end": "2026-11-30",
+  "end": "2026-12-02",
   "referrers": [
    {
-    "count": 28,
+    "count": 38,
     "name": "(unknown)"
    },
    {
@@ -568,6 +580,10 @@
    {
     "count": 4,
     "name": "github.com/Eesterlein/-data-analyst-portfolio"
+   },
+   {
+    "count": 3,
+    "name": "duckduckgo.com"
    },
    {
     "count": 3,
@@ -588,7 +604,7 @@
   ],
   "sizes": [
    {
-    "count": 10,
+    "count": 20,
     "name": "phone"
    },
    {
@@ -600,27 +616,27 @@
     "name": "desktop"
    },
    {
-    "count": 13,
+    "count": 16,
     "name": "desktophd"
    }
   ],
-  "start": "2026-11-01",
+  "start": "2026-11-03",
   "systems": [
+   {
+    "count": 21,
+    "name": "Windows"
+   },
    {
     "count": 18,
     "name": "macOS"
    },
    {
-    "count": 18,
-    "name": "Windows"
-   },
-   {
-    "count": 5,
-    "name": "Android"
-   },
-   {
-    "count": 5,
+    "count": 14,
     "name": "iOS"
+   },
+   {
+    "count": 6,
+    "name": "Android"
    },
    {
     "count": 2,
