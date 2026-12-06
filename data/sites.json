@@ -1,6 +1,6 @@
 {
  "code": "eesterlein",
- "collected_at": "2026-12-05T15:44:52Z",
+ "collected_at": "2026-12-06T15:46:53Z",
  "pages": {
   "/": {
    "daily": {
@@ -575,10 +575,10 @@
     "name": "Sweden"
    }
   ],
-  "end": "2026-12-05",
+  "end": "2026-12-06",
   "referrers": [
    {
-    "count": 48,
+    "count": 39,
     "name": "(unknown)"
    },
    {
@@ -628,7 +628,7 @@
     "name": "desktophd"
    }
   ],
-  "start": "2026-11-06",
+  "start": "2026-11-07",
   "systems": [
    {
     "count": 24,
