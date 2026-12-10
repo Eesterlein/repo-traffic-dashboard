@@ -1,6 +1,6 @@
 {
  "code": "eesterlein",
- "collected_at": "2026-12-09T21:16:25Z",
+ "collected_at": "2026-12-10T23:00:11Z",
  "pages": {
   "/": {
    "daily": {
@@ -644,7 +644,7 @@
  "snapshot": {
   "browsers": [
    {
-    "count": 38,
+    "count": 37,
     "name": "Chrome"
    },
    {
@@ -658,7 +658,7 @@
   ],
   "countries": [
    {
-    "count": 37,
+    "count": 36,
     "name": "United States"
    },
    {
@@ -702,7 +702,7 @@
     "name": "Sweden"
    }
   ],
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "referrers": [
    {
     "count": 42,
@@ -751,11 +751,11 @@
     "name": "desktop"
    },
    {
-    "count": 4,
+    "count": 3,
     "name": "desktophd"
    }
   ],
-  "start": "2026-11-10",
+  "start": "2026-11-11",
   "systems": [
    {
     "count": 24,
@@ -770,7 +770,7 @@
     "name": "Android"
    },
    {
-    "count": 7,
+    "count": 6,
     "name": "macOS"
    },
    {
