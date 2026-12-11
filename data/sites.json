@@ -1,6 +1,6 @@
 {
  "code": "eesterlein",
- "collected_at": "2026-12-10T23:00:11Z",
+ "collected_at": "2026-12-11T23:42:04Z",
  "pages": {
   "/": {
    "daily": {
@@ -648,7 +648,7 @@
     "name": "Chrome"
    },
    {
-    "count": 23,
+    "count": 29,
     "name": "Safari"
    },
    {
@@ -662,7 +662,7 @@
     "name": "United States"
    },
    {
-    "count": 7,
+    "count": 11,
     "name": "United Kingdom"
    },
    {
@@ -670,7 +670,7 @@
     "name": "Nigeria"
    },
    {
-    "count": 3,
+    "count": 4,
     "name": "Germany"
    },
    {
@@ -695,6 +695,10 @@
    },
    {
     "count": 1,
+    "name": "Spain"
+   },
+   {
+    "count": 1,
     "name": "Kuwait"
    },
    {
@@ -702,10 +706,10 @@
     "name": "Sweden"
    }
   ],
-  "end": "2026-12-10",
+  "end": "2026-12-11",
   "referrers": [
    {
-    "count": 42,
+    "count": 48,
     "name": "(unknown)"
    },
    {
@@ -739,7 +743,7 @@
   ],
   "sizes": [
    {
-    "count": 32,
+    "count": 38,
     "name": "phone"
    },
    {
@@ -755,15 +759,15 @@
     "name": "desktophd"
    }
   ],
-  "start": "2026-11-11",
+  "start": "2026-11-12",
   "systems": [
+   {
+    "count": 29,
+    "name": "iOS"
+   },
    {
     "count": 24,
     "name": "Windows"
-   },
-   {
-    "count": 23,
-    "name": "iOS"
    },
    {
     "count": 9,
