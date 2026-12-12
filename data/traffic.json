@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-11T23:41:36Z",
+ "collected_at": "2026-12-12T22:24:23Z",
  "owner": "Eesterlein",
  "repos": {
   "-data-analyst-portfolio": {
@@ -471,6 +471,18 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
@@ -533,7 +545,7 @@
      "uniques": 1
     }
    ],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "Appraiser-Photo-Processor": {
    "daily": {
@@ -1004,12 +1016,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 10,
-    "clones": 11,
+    "cloners": 9,
+    "clones": 10,
     "views": 1,
     "visitors": 1
    },
@@ -1037,7 +1061,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "Building-Local-LLMs-for-Private-Workflows": {
    "daily": {
@@ -1508,14 +1532,26 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 19,
-    "clones": 24,
-    "views": 3,
-    "visitors": 3
+    "cloners": 17,
+    "clones": 22,
+    "views": 1,
+    "visitors": 1
    },
    "meta": {
     "archived": false,
@@ -1534,26 +1570,14 @@
    },
    "paths": [
     {
-     "count": 2,
+     "count": 1,
      "path": "/Eesterlein/Building-Local-LLMs-for-Private-Workflows/actions",
      "title": "/actions",
-     "uniques": 2
-    },
-    {
-     "count": 1,
-     "path": "/Eesterlein/Building-Local-LLMs-for-Private-Workflows",
-     "title": "Overview",
      "uniques": 1
     }
    ],
-   "referrers": [
-    {
-     "count": 1,
-     "referrer": "Google",
-     "uniques": 1
-    }
-   ],
-   "updated": "2026-12-11T23:41:36Z"
+   "referrers": [],
+   "updated": "2026-12-12T22:24:23Z"
   },
   "Eesterlein": {
    "daily": {
@@ -2024,13 +2048,25 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 1,
+     "cu": 1,
+     "v": 1,
+     "vu": 1
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
     "cloners": 5,
     "clones": 5,
-    "views": 1,
+    "views": 2,
     "visitors": 1
    },
    "meta": {
@@ -2050,14 +2086,14 @@
    },
    "paths": [
     {
-     "count": 1,
+     "count": 2,
      "path": "/Eesterlein/Eesterlein",
      "title": "Overview",
      "uniques": 1
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "Gunnison-County-Map-Explorer": {
    "daily": {
@@ -2917,6 +2953,18 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
@@ -2950,7 +2998,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "Parcel-Based-MLS-Photo-Renaming-Classification-Tool": {
    "daily": {
@@ -3421,12 +3469,24 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 4,
-    "clones": 4,
+    "cloners": 5,
+    "clones": 5,
     "views": 0,
     "visitors": 0
    },
@@ -3447,7 +3507,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "ai-field-guide": {
    "daily": {
@@ -3816,12 +3876,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-23",
    "last14": {
-    "cloners": 4,
-    "clones": 4,
+    "cloners": 5,
+    "clones": 5,
     "views": 0,
     "visitors": 0
    },
@@ -3842,7 +3914,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "assessor-map": {
    "daily": {
@@ -4313,6 +4385,18 @@
      "cu": 3,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
@@ -4346,7 +4430,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "blue-mesa-water-report": {
    "daily": {
@@ -4619,12 +4703,24 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-11-08",
    "last14": {
-    "cloners": 9,
-    "clones": 9,
+    "cloners": 8,
+    "clones": 8,
     "views": 1,
     "visitors": 1
    },
@@ -4652,7 +4748,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "colorado-land-ownership": {
    "daily": {
@@ -5123,12 +5219,24 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 2,
+     "cu": 2,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
     "cloners": 7,
-    "clones": 9,
+    "clones": 11,
     "views": 0,
     "visitors": 0
    },
@@ -5149,7 +5257,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "covid-trials-ai": {
    "daily": {
@@ -5374,12 +5482,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 16,
+     "cu": 7,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-11-16",
    "last14": {
-    "cloners": 26,
-    "clones": 88,
+    "cloners": 32,
+    "clones": 92,
     "views": 0,
     "visitors": 0
    },
@@ -5400,7 +5520,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "cyclistic-bike-share-case-study": {
    "daily": {
@@ -5871,12 +5991,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 5,
-    "clones": 5,
+    "cloners": 4,
+    "clones": 4,
     "views": 0,
     "visitors": 0
    },
@@ -5897,7 +6029,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "eesterlein.github.io": {
    "daily": {
@@ -6368,6 +6500,18 @@
      "cu": 3,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
@@ -6401,7 +6545,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "git-sandbox-lab": {
    "daily": {
@@ -6872,6 +7016,18 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
@@ -6898,7 +7054,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "github-field-guide": {
    "daily": {
@@ -7201,6 +7357,18 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-11-03",
@@ -7234,7 +7402,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-airport-tracker": {
    "daily": {
@@ -7705,12 +7873,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 5,
-    "clones": 6,
+    "cloners": 7,
+    "clones": 8,
     "views": 0,
     "visitors": 0
    },
@@ -7731,7 +7911,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-assessor-audit": {
    "daily": {
@@ -8202,12 +8382,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
     "cloners": 5,
-    "clones": 8,
+    "clones": 10,
     "views": 1,
     "visitors": 1
    },
@@ -8235,7 +8427,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-assessor-map": {
    "daily": {
@@ -8897,6 +9089,18 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-11-08",
@@ -8923,7 +9127,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-building-stock": {
    "daily": {
@@ -9394,12 +9598,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 6,
-    "clones": 7,
+    "cloners": 7,
+    "clones": 8,
     "views": 0,
     "visitors": 0
    },
@@ -9420,7 +9636,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-county-property-tax-calculator": {
    "daily": {
@@ -9891,12 +10107,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
     "cloners": 6,
-    "clones": 7,
+    "clones": 6,
     "views": 0,
     "visitors": 0
    },
@@ -9917,7 +10145,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-flower-atlas": {
    "daily": {
@@ -10106,12 +10334,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-11-22",
    "last14": {
-    "cloners": 10,
-    "clones": 10,
+    "cloners": 9,
+    "clones": 9,
     "views": 0,
     "visitors": 0
    },
@@ -10132,7 +10372,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-housing-snapshots": {
    "daily": {
@@ -10603,12 +10843,24 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 8,
-    "clones": 8,
+    "cloners": 9,
+    "clones": 9,
     "views": 1,
     "visitors": 1
    },
@@ -10636,7 +10888,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-land-attribute-dashboard": {
    "daily": {
@@ -11509,6 +11761,18 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
@@ -11535,7 +11799,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-permit-portal": {
    "daily": {
@@ -12006,6 +12270,18 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
@@ -12039,7 +12315,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-property-eye": {
    "daily": {
@@ -12510,12 +12786,24 @@
      "cu": 23,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 43,
-    "clones": 134,
+    "cloners": 42,
+    "clones": 133,
     "views": 0,
     "visitors": 0
    },
@@ -12536,7 +12824,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-residential-condition": {
    "daily": {
@@ -13007,12 +13295,24 @@
      "cu": 2,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 6,
-    "clones": 6,
+    "cloners": 7,
+    "clones": 7,
     "views": 0,
     "visitors": 0
    },
@@ -13033,7 +13333,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-str-dashboard": {
    "daily": {
@@ -13408,6 +13708,18 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-22",
@@ -13441,7 +13753,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "gunnison-str-workspace": {
    "daily": {
@@ -14414,12 +14726,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 3,
+     "cu": 3,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 7,
-    "clones": 8,
+    "cloners": 8,
+    "clones": 9,
     "views": 1,
     "visitors": 1
    },
@@ -14447,7 +14771,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "lottery-project": {
    "daily": {
@@ -14918,12 +15242,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 2,
-    "clones": 2,
+    "cloners": 3,
+    "clones": 3,
     "views": 0,
     "visitors": 0
    },
@@ -14944,7 +15280,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "repo-traffic-dashboard": {
    "daily": {
@@ -15403,12 +15739,24 @@
      "cu": 2,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 3,
+     "cu": 2,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 4,
+     "cu": 3,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 53,
-    "clones": 108,
+    "cloners": 47,
+    "clones": 93,
     "views": 1,
     "visitors": 1
    },
@@ -15421,8 +15769,8 @@
     "homepage": "https://eesterlein.github.io/repo-traffic-dashboard/",
     "language": "HTML",
     "pages": true,
-    "pushed": "2026-12-10",
-    "size_kb": 138,
+    "pushed": "2026-12-11",
+    "size_kb": 139,
     "stars": 0,
     "url": "https://github.com/Eesterlein/repo-traffic-dashboard",
     "watchers": 0
@@ -15436,7 +15784,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "second-thought": {
    "daily": {
@@ -15895,12 +16243,24 @@
      "cu": 0,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
    "last14": {
-    "cloners": 12,
-    "clones": 25,
+    "cloners": 11,
+    "clones": 24,
     "views": 1,
     "visitors": 1
    },
@@ -15928,7 +16288,7 @@
     }
    ],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "storybook-components": {
    "daily": {
@@ -16399,6 +16759,18 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
@@ -16425,7 +16797,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "us-state-demographics-sql-acs2019": {
    "daily": {
@@ -16896,6 +17268,18 @@
      "cu": 1,
      "v": 0,
      "vu": 0
+    },
+    "2026-12-10": {
+     "c": 1,
+     "cu": 1,
+     "v": 0,
+     "vu": 0
+    },
+    "2026-12-11": {
+     "c": 0,
+     "cu": 0,
+     "v": 0,
+     "vu": 0
     }
    },
    "first_tracked": "2026-10-08",
@@ -16922,7 +17306,7 @@
    },
    "paths": [],
    "referrers": [],
-   "updated": "2026-12-11T23:41:36Z"
+   "updated": "2026-12-12T22:24:23Z"
   },
   "zillow-photo-scraper-scraperapi": {
    "daily": {
