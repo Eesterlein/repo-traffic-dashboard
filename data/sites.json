@@ -1,6 +1,6 @@
 {
  "code": "eesterlein",
- "collected_at": "2026-12-12T22:25:02Z",
+ "collected_at": "2026-12-13T21:52:55Z",
  "pages": {
   "/": {
    "daily": {
@@ -749,10 +749,10 @@
     "name": "Sweden"
    }
   ],
-  "end": "2026-12-12",
+  "end": "2026-12-13",
   "referrers": [
    {
-    "count": 51,
+    "count": 49,
     "name": "(unknown)"
    },
    {
@@ -764,20 +764,12 @@
     "name": "teams.public.onecdn.static.microsoft"
    },
    {
-    "count": 4,
-    "name": "github.com/Eesterlein/-data-analyst-portfolio"
-   },
-   {
     "count": 3,
     "name": "duckduckgo.com"
    },
    {
-    "count": 3,
-    "name": "www.linkedin.com"
-   },
-   {
     "count": 1,
-    "name": "bing.com"
+    "name": "www.linkedin.com"
    },
    {
     "count": 1,
@@ -802,7 +794,7 @@
     "name": "desktophd"
    }
   ],
-  "start": "2026-11-13",
+  "start": "2026-11-14",
   "systems": [
    {
     "count": 30,
