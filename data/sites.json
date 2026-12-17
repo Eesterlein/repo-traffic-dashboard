@@ -1,6 +1,6 @@
 {
  "code": "eesterlein",
- "collected_at": "2026-12-16T17:22:38Z",
+ "collected_at": "2026-12-17T13:22:26Z",
  "pages": {
   "/": {
    "daily": {
@@ -703,7 +703,7 @@
  "snapshot": {
   "browsers": [
    {
-    "count": 33,
+    "count": 34,
     "name": "Chrome"
    },
    {
@@ -738,15 +738,15 @@
    },
    {
     "count": 3,
+    "name": "Australia"
+   },
+   {
+    "count": 3,
     "name": "India"
    },
    {
     "count": 3,
     "name": "Singapore"
-   },
-   {
-    "count": 2,
-    "name": "Australia"
    },
    {
     "count": 2,
@@ -773,7 +773,7 @@
     "name": "Sweden"
    }
   ],
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "referrers": [
    {
     "count": 54,
@@ -790,6 +790,10 @@
    {
     "count": 3,
     "name": "duckduckgo.com"
+   },
+   {
+    "count": 1,
+    "name": "Google"
    },
    {
     "count": 1,
@@ -814,18 +818,18 @@
     "name": "desktop"
    },
    {
-    "count": 4,
+    "count": 5,
     "name": "desktophd"
    }
   ],
-  "start": "2026-11-17",
+  "start": "2026-11-18",
   "systems": [
    {
     "count": 28,
     "name": "iOS"
    },
    {
-    "count": 18,
+    "count": 19,
     "name": "Windows"
    },
    {
