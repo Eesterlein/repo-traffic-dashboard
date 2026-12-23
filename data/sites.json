@@ -1,6 +1,6 @@
 {
  "code": "eesterlein",
- "collected_at": "2026-12-22T14:17:39Z",
+ "collected_at": "2026-12-23T13:59:19Z",
  "pages": {
   "/": {
    "daily": {
@@ -719,7 +719,7 @@
     "name": "Safari"
    },
    {
-    "count": 29,
+    "count": 26,
     "name": "Chrome"
    },
    {
@@ -729,7 +729,7 @@
   ],
   "countries": [
    {
-    "count": 24,
+    "count": 22,
     "name": "United States"
    },
    {
@@ -783,16 +783,12 @@
    {
     "count": 1,
     "name": "Russia"
-   },
-   {
-    "count": 1,
-    "name": "Sweden"
    }
   ],
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "referrers": [
    {
-    "count": 57,
+    "count": 55,
     "name": "(unknown)"
    },
    {
@@ -806,10 +802,6 @@
    {
     "count": 1,
     "name": "Google"
-   },
-   {
-    "count": 1,
-    "name": "chatgpt.com"
    }
   ],
   "sizes": [
@@ -818,11 +810,11 @@
     "name": "phone"
    },
    {
-    "count": 4,
+    "count": 3,
     "name": "tablet"
    },
    {
-    "count": 15,
+    "count": 13,
     "name": "desktop"
    },
    {
@@ -830,26 +822,26 @@
     "name": "desktophd"
    }
   ],
-  "start": "2026-11-23",
+  "start": "2026-11-24",
   "systems": [
    {
     "count": 32,
     "name": "iOS"
    },
    {
-    "count": 14,
-    "name": "Windows"
-   },
-   {
     "count": 13,
     "name": "Android"
    },
    {
-    "count": 6,
+    "count": 13,
+    "name": "Windows"
+   },
+   {
+    "count": 5,
     "name": "macOS"
    },
    {
-    "count": 4,
+    "count": 3,
     "name": "Linux"
    }
   ]
