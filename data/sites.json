@@ -1,6 +1,6 @@
 {
  "code": "eesterlein",
- "collected_at": "2026-12-25T13:59:17Z",
+ "collected_at": "2026-12-26T13:22:58Z",
  "pages": {
   "/": {
    "daily": {
@@ -780,10 +780,10 @@
     "name": "Russia"
    }
   ],
-  "end": "2026-12-25",
+  "end": "2026-12-26",
   "referrers": [
    {
-    "count": 56,
+    "count": 55,
     "name": "(unknown)"
    },
    {
@@ -821,7 +821,7 @@
     "name": "desktophd"
    }
   ],
-  "start": "2026-11-26",
+  "start": "2026-11-27",
   "systems": [
    {
     "count": 32,
