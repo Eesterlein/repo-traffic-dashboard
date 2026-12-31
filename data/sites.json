@@ -1,6 +1,6 @@
 {
  "code": "eesterlein",
- "collected_at": "2026-12-30T14:29:57Z",
+ "collected_at": "2026-12-31T14:41:52Z",
  "pages": {
   "/": {
    "daily": {
@@ -708,34 +708,30 @@
  "snapshot": {
   "browsers": [
    {
-    "count": 31,
+    "count": 28,
     "name": "Safari"
    },
    {
-    "count": 25,
+    "count": 24,
     "name": "Chrome"
    },
    {
-    "count": 8,
+    "count": 5,
     "name": "Firefox"
    }
   ],
   "countries": [
    {
-    "count": 21,
+    "count": 20,
     "name": "United States"
    },
    {
-    "count": 13,
+    "count": 11,
     "name": "United Kingdom"
    },
    {
     "count": 6,
     "name": "Indonesia"
-   },
-   {
-    "count": 5,
-    "name": "Nigeria"
    },
    {
     "count": 4,
@@ -747,7 +743,7 @@
    },
    {
     "count": 3,
-    "name": "Singapore"
+    "name": "Netherlands"
    },
    {
     "count": 2,
@@ -758,8 +754,12 @@
     "name": "Mexico"
    },
    {
-    "count": 2,
-    "name": "Malaysia"
+    "count": 1,
+    "name": "Andorra"
+   },
+   {
+    "count": 1,
+    "name": "Canada"
    },
    {
     "count": 1,
@@ -771,22 +771,22 @@
    },
    {
     "count": 1,
+    "name": "Nigeria"
+   },
+   {
+    "count": 1,
     "name": "Russia"
    }
   ],
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "referrers": [
    {
-    "count": 41,
+    "count": 43,
     "name": "(unknown)"
    },
    {
     "count": 4,
     "name": "github.com"
-   },
-   {
-    "count": 3,
-    "name": "duckduckgo.com"
    },
    {
     "count": 1,
@@ -799,11 +799,11 @@
   ],
   "sizes": [
    {
-    "count": 46,
+    "count": 38,
     "name": "phone"
    },
    {
-    "count": 3,
+    "count": 4,
     "name": "tablet"
    },
    {
@@ -815,27 +815,27 @@
     "name": "desktophd"
    }
   ],
-  "start": "2026-12-01",
+  "start": "2026-12-02",
   "systems": [
    {
-    "count": 31,
+    "count": 28,
     "name": "iOS"
    },
    {
-    "count": 15,
-    "name": "Android"
-   },
-   {
-    "count": 10,
+    "count": 14,
     "name": "Windows"
    },
    {
-    "count": 5,
-    "name": "macOS"
+    "count": 10,
+    "name": "Android"
    },
    {
-    "count": 3,
+    "count": 4,
     "name": "Linux"
+   },
+   {
+    "count": 1,
+    "name": "macOS"
    }
   ]
  },
